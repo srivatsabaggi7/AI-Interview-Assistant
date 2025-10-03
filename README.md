@@ -63,8 +63,8 @@ To build a React application that functions as an AI-powered interview assistant
 ### Installation
 1. Clone the repository
    ```bash
-   git clone https://github.com/your-username/swipe-interview-assistant.git
-   cd swipe-interview-assistant
+   git clone https://github.com/srivatsabaggi7/ai-interview-assistant.git
+   cd ai-interview-assistant
    ```
 
 2. Install dependencies
@@ -121,14 +121,7 @@ To build a React application that functions as an AI-powered interview assistant
 3. Use the search bar to find specific candidates or sort the list.
 4. Click on any candidate to open a detailed view of their interview, including all questions, answers, AI score, and summary.
 
-## Deliverables
-1. Public GitHub repository with this `README.md` file.
-2. Live demo of the application (e.g., deployed on Vercel/Netlify).
-3. A 2–5 minute demo video showcasing the application's features.
-4. Submission via the provided Google Form: <mcurl name="Google Forms: Sign-in" url="https://forms.gle/Yx5HGCQzHFmHF1wM6"></mcurl>
-
 ## Notes
-- Ambiguous aspects of the assignment were addressed by choosing the most practical and effective implementation paths.
 - AI APIs were utilized extensively for question generation and summarization.
 
 ## Acknowledgments
